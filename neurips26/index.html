@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>NeurIPS Sydney Notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F7F5;--card:#FFFFFF;--ink:#1A1D1C;--mute:#5E6562;--line:#E2E5E2;--accent:#0B7A75;--accent-soft:#E3F2F0;--star:#B7791F;--chip:#EEF0EE}
+@media (prefers-color-scheme:dark){:root{--bg:#121514;--card:#1B1F1E;--ink:#E8ECEA;--mute:#9AA39F;--line:#2C3230;--accent:#55C4BB;--accent-soft:#1D3331;--star:#E0B060;--chip:#262B29}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 64px}
+header{padding:28px 0 8px}
+h1{font-size:26px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0;font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--line);margin:12px 0 8px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--chip);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:500}
+nav a:hover{background:var(--accent-soft);color:var(--accent)}
+h2{font-size:20px;margin:32px 0 10px;scroll-margin-top:60px}
+h3{font-size:16px;margin:24px 0 10px;scroll-margin-top:60px}
+h3 span{color:var(--mute);font-weight:500}
+p{margin:0 0 10px}
+a{color:var(--accent)}
+.tips{display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+details[open]{padding-bottom:14px}
+summary{cursor:pointer;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";display:inline-block;width:18px;color:var(--accent);font-weight:700}
+details[open] summary::before{content:"–"}
+details ul{margin:8px 0 0;padding-left:20px}
+details li{margin:4px 0}
+.say{display:block;background:var(--accent-soft);border-radius:8px;padding:8px 10px;margin:6px 0;font-style:italic}
+.pitch{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.pitch dl{margin:10px 0 0;display:grid;gap:8px}
+.pitch dt{font-weight:600;font-size:14px;color:var(--accent)}
+.pitch dd{margin:0}
+.sess{margin-top:8px}
+.own{background:var(--accent-soft);border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.card.pri{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+.top{display:flex;align-items:center;gap:8px;font:500 13px/1 "JetBrains Mono",ui-monospace,monospace;color:var(--mute)}
+.pos{background:var(--chip);padding:3px 6px;border-radius:6px;color:var(--ink)}
+.star{color:var(--star);font-size:15px}
+.card h4{margin:8px 0 2px;font-size:16px}
+.ttl{display:block;font-size:14px;color:var(--mute);text-decoration:none;margin-bottom:8px}
+.ttl:hover{color:var(--accent);text-decoration:underline}
+.sum{font-size:15px;margin:0 0 8px}
+.q{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:6px 0;border-top:1px dashed var(--line);font-size:15px}
+.ql{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);padding-top:2px}
+.note{font-size:13px;color:var(--mute);margin:6px 0 0}
+@media (max-width:480px){.q{grid-template-columns:1fr;gap:2px}}
+footer{margin-top:40px;color:var(--mute);font-size:13px}
+footer ul{padding-left:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>NeurIPS Sydney Notes</h1>
+  <p class="sub">Ahmed Heakl · what to ask at the posters I'm visiting, and how to turn a two-minute chat into a real connection. Updated Mon 07 Dec, 07:57 AEDT.</p>
+</header>
+
+<nav aria-label="Sections">
+  <a href="#guide">Guide</a><a href="#pitch">My pitch</a><a href="#tue">Tue 8</a><a href="#wed">Wed 9</a><a href="#thu">Thu 10</a><a href="#sources">Sources</a>
+</nav>
+
+<h2 id="guide">How to talk to people here</h2>
+<div class="tips">
+  <details open><summary>Walk up. They want you to.</summary>
+    <ul>
+      <li>Plenty of posters get few visitors, so someone who stops with a real question is remembered. Senior people expect students to come and talk to them.</li>
+      <li>An empty poster is the easiest opener in the hall. So is the person standing alone at a social.</li>
+    </ul>
+  </details>
+  <details open><summary>The two-minute arc at a poster</summary>
+    <ul>
+      <li>Read the poster for 30 seconds before you speak, so your first question is specific.</li>
+      <li>Ask the "Open with" question. Then mostly listen.</li>
+      <li>Ask the "Then" question about a design choice, a limitation, or what comes next.</li>
+      <li>Only now link it to your work, in one sentence. If they lean in, go deeper. If not, move on.</li>
+      <li>End with a next step: <span class="say">"Can I message you on X to keep this going?"</span></li>
+    </ul>
+  </details>
+  <details><summary>Asking about internships without making it weird</summary>
+    <ul>
+      <li>Research first, ask last. Never open with "are you hiring".</li>
+      <li><span class="say">"Does your team take interns? I'm free from May to December 2027."</span></li>
+      <li>If yes, ask who to email and say you'll send your resume tonight. Then actually send it tonight.</li>
+      <li>If they're swamped, ask for the best way to reach them and leave. A short chat that ends well beats a long one that drags.</li>
+    </ul>
+  </details>
+  <details><summary>Making friends, not just contacts</summary>
+    <ul>
+      <li>Talk to the other students at the poster too. They become your collaborators and future colleagues.</li>
+      <li>Best universal opener: <span class="say">"What's the best thing you've seen so far?"</span> You also get free poster tips.</li>
+      <li>Say yes to group dinners and socials, and sit next to someone you don't know.</li>
+      <li>Remember one personal detail (where they're based, what excites them) and use it when you follow up.</li>
+      <li>Introduce people to each other. Being the connector is the fastest way to be remembered.</li>
+    </ul>
+  </details>
+  <details><summary>Good small talk at NeurIPS</summary>
+    <ul>
+      <li>Best poster or talk so far, and why.</li>
+      <li>What they think is overhyped or underrated this year. Self-improvement, test-time scaling and world models are all fair game.</li>
+      <li>What they'd work on with unlimited compute.</li>
+      <li>How they got into their area, and what their team is like day to day.</li>
+      <li>Where they're based, how the trip to Sydney went, food or beach tips.</li>
+      <li>Skip: pitching your own paper for five minutes, reviewer gossip, and politics.</li>
+    </ul>
+  </details>
+  <details><summary>Exit lines</summary>
+    <ul>
+      <li><span class="say">"I'll let you talk to others, it was great meeting you. Are you on X?"</span></li>
+      <li><span class="say">"I'm heading to the SkillOS poster next, want to come?"</span></li>
+    </ul>
+  </details>
+  <details><summary>After each chat, and after the conference</summary>
+    <ul>
+      <li>Right after, write one line in your phone: name, what you talked about, what you promised.</li>
+      <li>Follow up within a day. Mention something specific from the chat and attach what you promised.</li>
+      <li>One gentle reminder after a week is fine. More than that is too much.</li>
+      <li>Pace yourself. Four to six real conversations a day is a great day. Take a break between sessions.</li>
+    </ul>
+  </details>
+</div>
+
+<h2 id="pitch">My pitch</h2>
+<div class="pitch">
+  <p><b>10 seconds.</b> <span class="say">"I'm Ahmed, a first-year PhD at MBZUAI with Salman Khan and Fahad Khan. I work on vision-language models that improve themselves and run fast on video."</span></p>
+  <p>Then pick the one line that matches the poster.</p>
+  <dl>
+    <dt>Self-improvement</dt><dd>VQS, program-verified self-evolution for VLMs. Label correctness went from 76% to 94%, and Qwen3-VL gained up to 3.18 points across 10 benchmarks.</dd>
+    <dt>Adaptive compute</dt><dd>Dr.LLM (ICLR 2026). Per-layer routers let a frozen LLM skip or repeat blocks, +3.4 points of accuracy with 3 to 11 fewer layers per query.</dd>
+    <dt>Streaming video</dt><dd>EfficientStream, real-time streaming video understanding on a phone. At Tavus I'm building an omni full-duplex streaming model, where DPO and on-policy distillation raised tool-calling accuracy by 47% and halved turn-taking latency.</dd>
+    <dt>Weight space and reasoning</dt><dd>Looped Weight-Space Programming. An LLM writes every weight of a tiny looped transformer, 928 weights, no training, and it solves 100% of Maze-Hard.</dd>
+    <dt>World models</dt><dd>WorldCache (ECCV 2026), content-aware caching that speeds up video world models.</dd>
+    <dt>Knowledge over time</dt><dd>My NeurIPS paper, poster #S505, on temporal knowledge drift inside LLM representations.</dd>
+    <dt>Documents</dt><dd>DocAtlas (EMNLP 2026), document understanding across 80+ languages.</dd>
+  </dl>
+</div>
+
+<h2 id="tue">Tuesday 8 December</h2>
+<section class="sess" id="s1"><h3>Session 1 <span>Tue 8 Dec, 10:00–13:00</span></h3><div class="own">Your poster is in this session, <b>#S505</b>, 10:00 to 13:00. Walk the hall when a coauthor is covering.<div class="q"><span class="ql">Your pitch</span><span class="qt">This is our poster. We found a simple linear probe on hidden states flags outdated facts with 0.80 to 0.93 AUROC, while confidence checks stay near chance.</span></div><div class="q"><span class="ql">Ask them</span><span class="qt">What surprised us most is that the drift direction is almost perpendicular to correctness and uncertainty. Do you think a RAG system could use a signal like this?</span></div></div><article class="card pri">
+  <div class="top"><span class="time">10:00</span><span class="pos">#S2305</span><span class="star" title="Priority">★</span></div>
+  <h4>Jonathan Lorraine (NVIDIA Toronto)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/152426" target="_blank" rel="noopener">Addressable Memory for Video World Models</a>
+  <p class="sum">Proposes WorldTrace, a training-free KV-cache memory for interactive video world models that gives compressed memory slots in-range virtual RoPE positions so long rollouts can still recall earlier scenes, tested on a new LoopBench.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you pick the virtual position for a merged summary slot. Is it tied to when the merged frames happened, or just any in-range slot?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Using the model&#x27;s own attention to decide what stays verbatim is neat. Does that bias memory toward what matters now and hurt scenes you revisit much later?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">LoopBench checks reconstruction after a detour. Do you also see gains when the scene changed while you were away, like an object that got moved?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">My WorldCache project also targets video world models, using content-aware caching for speed, so I&#x27;m wondering if your merge policy could double as a compute saver.</span></div>
+</article><article class="card pri">
+  <div class="top"><span class="time">10:20</span><span class="pos">#S2709</span><span class="star" title="Priority">★</span></div>
+  <h4>Taco Cohen (Meta FAIR)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/152022" target="_blank" rel="noopener">Don’t Let Gains FADE: Breaking Down Policy Gradient Weights in RL</a>
+  <p class="sum">Splits RL policy-gradient advantages into a solve-rate scaling term and a baseline term, links the first to inference scaling and the second to training stability, and proposes FADE, an advantage that tunes its weighting from training dynamics.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious which c of p shapes help pass at k versus pass at 1. Does upweighting hard problems buy diversity at the cost of greedy accuracy?</span></div><div class="q"><span class="ql">Then</span><span class="qt">FADE schedules the weight from training dynamics. Which signal does it actually read, and does it still help if you already use entropy bonuses or clipping tricks?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Did you try FADE beyond math, say code with unit-test rewards? I&#x27;d guess per-problem solve rates look pretty different there.</span></div>
+</article><article class="card pri">
+  <div class="top"><span class="time">10:40</span><span class="pos">#S3320</span><span class="star" title="Priority">★</span></div>
+  <h4>Shalini De Mello (NVIDIA)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/151279" target="_blank" rel="noopener">World from Motion: Generative Dynamic Gaussian Reconstruction from Monocular Video</a>
+  <p class="sum">Conditions a video model on renderings of appearance, geometry and 3D motion from a rough monocular reconstruction to fix artifacts and fill gaps, then distills the results back into one consistent dynamic 3D Gaussian scene.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you simulate the monocular artifacts for training. Did you see a gap between your synthetic artifacts and real in-the-wild reconstructions?</span></div><div class="q"><span class="ql">Then</span><span class="qt">When you distill generations back into one 3DGS, what happens if the video model invents motion that conflicts across views? Do you iterate, or is one pass enough?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">How long does the full pipeline take per video? I&#x27;m wondering if it could ever get close to real time, or if it&#x27;s an offline tool by design.</span></div>
+</article><article class="card pri">
+  <div class="top"><span class="time">11:00</span><span class="pos">#S3801</span><span class="star" title="Priority">★</span></div>
+  <h4>Yale Song (Google) + Fadime Sener (Meta)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/139366" target="_blank" rel="noopener">Don&#x27;t Pause! Every prediction matters in a streaming video</a>
+  <p class="sum">Introduces SPOT-Bench, a streaming video benchmark that scores outputs across the whole video with a Timeliness-F1 metric, plus Ctrl-SPOT, a training-free controller that keeps MLLMs from spamming or going silent.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how Timeliness-F1 decides an answer is on time. How much slack do you give after an event before a response counts as late?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Post-training for silence made models unresponsive. Do you think a controller on top is fundamentally better, or could the right training objective fix it?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Half the video is dead-time with no answer expected. Have you thought about using that time to precompute, so latency drops when the event finally comes?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">At Tavus I&#x27;m building a full-duplex streaming model for proactive responses, and we cut turn-taking latency by 2x, so the when-to-speak problem is close to my work.</span></div>
+</article><article class="card pri">
+  <div class="top"><span class="time">11:20</span><span class="pos">#S4819</span><span class="star" title="Priority">★</span></div>
+  <h4>Hadi Alzayer (GDM)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/152131" target="_blank" rel="noopener">Masked Visual Actions for Unified World Modeling</a>
+  <p class="sum">Fine-tunes a video model so actions are given as partially revealed pixel trajectories of any entity, letting one checkpoint act as a forward model or an inverse model depending on what is revealed.</p><div class="q"><span class="ql">Open with</span><span class="qt">I like that the same checkpoint does forward and inverse modeling just by changing what you reveal. What happens if you reveal robot and object motion together?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Only 15 hours of masked examples is small. I think most priors come from pretraining, so where does it break, like deformable objects or heavy occlusion?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">For policy evaluation the imagined rollouts track real outcomes. How long can a rollout go before that correlation drops, and is rollout speed a bottleneck for planning?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">I worked on WorldCache, content-aware caching to speed up video world models, so I&#x27;m curious whether rollout cost limits how many candidate futures you can rank.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">11:40</span><span class="pos">#S2915</span></div>
+  <h4>Jianfeng Gao (Microsoft Research)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/152104" target="_blank" rel="noopener">Reinforcement World Model Learning for LLM-based Agents</a>
+  <p class="sum">Trains LLM agents to predict the next text state of their environment with RL, rewarding embedding similarity between predicted and real next states, which improves agents on ALFWorld and tau2-Bench without expert data.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious which embedding model you used as the distance. Did the choice matter much, and did you ever see the policy game the embedding space?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Combined with task rewards you beat direct task RL. Do you do world modeling first and then task RL, or mix them, and does the order matter?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Text states are fairly clean in ALFWorld. How would this work with messy observations like full web pages or screenshots, where the next state is huge?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">12:00</span><span class="pos">#S3020</span></div>
+  <h4>Kevin Murphy (GDM)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/149966" target="_blank" rel="noopener">Joint Learning of Hierarchical Neural Options and Abstract World Model</a>
+  <p class="sum">Jointly learns hierarchical neural options and an abstract world model over states and time, so an agent can pick up composable skills with less data on Object-Centric Atari and robotic block stacking.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how the abstract world model decides what to abstract away. Is the state abstraction learned, or does it come from the object-centric inputs?</span></div><div class="q"><span class="ql">Then</span><span class="qt">How do you think this scales to raw pixels without object-centric features? I think that&#x27;s the step that would make it usable on real robots.</span></div>
+</article></section>
+<section class="sess" id="s2"><h3>Session 2 <span>Tue 8 Dec, 17:00–20:00</span></h3><article class="card pri">
+  <div class="top"><span class="time">17:00</span><span class="pos">#S3412</span><span class="star" title="Priority">★</span></div>
+  <h4>Amir Habibian (Qualcomm Amsterdam)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/151986" target="_blank" rel="noopener">MobileWan: Closing the Quality Gap for Mobile Video Diffusion</a>
+  <p class="sum">Brings the 5B Wan2.2 video diffusion transformer onto a phone by distilling it into a chunk-wise autoregressive model with causal linear attention, pruning attention heads with learned gates, and cutting sampling steps.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how much quality you lose going to chunk-wise linear attention. Do you see drift or seams between chunks over the five seconds?</span></div><div class="q"><span class="ql">Then</span><span class="qt">The head-pruning gates use a noise-biased sparsity objective. Do different noise levels want different heads, and did you consider timestep-dependent pruning?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">W8A8 is projected around 20 seconds versus about 80 under W8A16. What&#x27;s holding W8A8 back right now, the DiT or the VAE?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">I worked on Mobile-O, unified multimodal understanding and generation on mobile devices, so I&#x27;m really curious how you handled memory on the phone.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">17:20</span><span class="pos">#S204</span></div>
+  <h4>Assran, Ballas, LeCun (Meta FAIR)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/155510" target="_blank" rel="noopener">Hierarchical World Models with Implicit Dynamics</a>
+  <p class="sum">Builds a two-level world model where a high-level model proposes reachable state transitions and a low-level world model acts as an inverse dynamics solver that turns them into actions for long-horizon planning.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how the high-level model knows a transition is reachable. Is reachability learned only from data segments, or checked by the low-level model?</span></div><div class="q"><span class="ql">Then</span><span class="qt">You stitch short segments into new long plans. What goes wrong when the high level proposes something the low level can&#x27;t actually execute?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">17:40</span><span class="pos">#S2004</span></div>
+  <h4>Pablo Samuel Castro (GDM Montreal)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/153805" target="_blank" rel="noopener">A Mechanistic Analysis of Looped Reasoning Language Models</a>
+  <p class="sum">Looks inside looped language models and finds each layer in the loop settles to its own fixed point, so attention behavior stabilizes and every recurrence repeats feedforward-like stages of inference.</p><div class="q"><span class="ql">Open with</span><span class="qt">If each layer hits a fixed point, does looping past convergence just waste compute? I&#x27;m curious if you can detect convergence and exit early.</span></div><div class="q"><span class="ql">Then</span><span class="qt">Which architectural choices made the fixed points unstable or not show up at all? I&#x27;d love to know what you&#x27;d tell someone designing a looped model tomorrow.</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Does this cyclic picture change on harder problems, where you&#x27;d hope more loops mean more reasoning rather than repeating the same stages?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">In Dr.LLM I trained per-layer routers that let a frozen LLM skip or repeat blocks, so your stages of inference picture makes me wonder which repeats actually help.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">18:00</span><span class="pos">#S1301</span></div>
+  <h4>Dongdong Chen (Microsoft)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/151264" target="_blank" rel="noopener">SkillOpt: Executive Strategy for Self-Evolving Agent Skills</a>
+  <p class="sum">Treats an agent&#x27;s skill document as trainable state, with a separate optimizer model proposing small edits from scored rollouts and keeping only edits that improve a held-out score.</p><div class="q"><span class="ql">Open with</span><span class="qt">I love the textual learning-rate idea. How do you set the edit budget, and what happens to the skill doc if it&#x27;s too generous?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Accepting only strict validation gains feels like it could overfit the validation set. Did you see that, and how big is the held-out split?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">18:20</span><span class="pos">#S4203</span></div>
+  <h4>Marco Cuturi, Pierre Ablin (Apple Paris)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/149948" target="_blank" rel="noopener">Locking Pretrained Weights via Deep Low-Rank Residual Distillation</a>
+  <p class="sum">Protects open weights from unwanted fine-tuning by swapping each MLP for a distilled deep low-rank residual network that keeps inference cheap but makes backprop memory-hungry and hard to optimize.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious what stops an attacker from distilling the DLR-Net back into a normal MLP. Is that just too expensive at scale?</span></div><div class="q"><span class="ql">Then</span><span class="qt">How much does the deep low-rank version cost at inference compared to the original MLP, in actual latency rather than parameter count?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">18:40</span><span class="pos">#S4410</span></div>
+  <h4>Apple</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/148695" target="_blank" rel="noopener">DACA-GRPO: Denoising-Aware Credit Assignment for Reinforcement Learning in Diffusion Language Models</a>
+  <p class="sum">Improves GRPO for diffusion language models by weighting tokens with denoising progress scores and estimating likelihoods with stratified masking to reduce mean-field bias.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious what a high denoising progress score usually looks like. Are the important tokens the ones decided early, or the late ones?</span></div><div class="q"><span class="ql">Then</span><span class="qt">The constraint satisfaction gain is huge, around 36 points. Why do you think diffusion models benefit so much more there than on math?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">19:00</span><span class="pos">#S4716</span></div>
+  <h4>Shizhe Diao (NVIDIA)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/153292" target="_blank" rel="noopener">Recursive Multi-Agent Systems</a>
+  <p class="sum">Connects several agents into one latent-space recursion loop through a light RecursiveLink module and co-trains the whole system, beating text-based multi-agent setups while using far fewer tokens.</p><div class="q"><span class="ql">Open with</span><span class="qt">Since agents pass latent states instead of text, how do you connect agents with different hidden sizes? Is RecursiveLink basically a learned projection?</span></div><div class="q"><span class="ql">Then</span><span class="qt">With no text between agents you lose readability. Can you still tell which agent caused a mistake, or do you decode the latents somehow?</span></div>
+</article></section>
+
+<h2 id="wed">Wednesday 9 December</h2>
+<section class="sess" id="s3"><h3>Session 3 <span>Wed 9 Dec, 10:00–13:00</span></h3><article class="card pri">
+  <div class="top"><span class="time">10:00</span><span class="pos">#S2014</span><span class="star" title="Priority">★</span></div>
+  <h4>Koki Nagano (NVIDIA)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/152739" target="_blank" rel="noopener">DyaPlex: Full-Duplex Speech-Motion Model for Dyadic Interaction</a>
+  <p class="sum">Adds a streaming motion pathway to a frozen full-duplex speech model through a dual-tower Transformer with interleaved dyadic tokens and a time-aligned speech-motion RoPE, so an agent can talk and move while listening.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you keep speech and motion in sync while streaming. Does the time-aligned RoPE handle it alone, or do you need extra buffering?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Freezing the speech model keeps its reasoning. Did you see cases where motion should change what the agent says, which the frozen tower can&#x27;t learn?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">How do you evaluate dyadic quality, like good nods while listening? Is it mostly human studies or automatic metrics?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">At Tavus I&#x27;m building an omni full-duplex streaming model with proactive responses, and we cut turn-taking latency by 2x, so this is really close to what I do.</span></div>
+</article><article class="card pri">
+  <div class="top"><span class="time">10:15</span><span class="pos">#S2910</span><span class="star" title="Priority">★</span></div>
+  <h4>Zifeng Wang + Chen-Yu Lee (Google)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/151446" target="_blank" rel="noopener">SkillOS: Learning Skill Curation for Self-Evolving Agents</a>
+  <p class="sum">Trains a skill curator with RL to maintain a shared skill repository for a frozen executor agent, using grouped task streams where earlier tasks update skills and later related tasks reward those updates.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you build the grouped task streams. How do you decide two tasks are related enough that the later one should judge the curation?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Delayed rewards make credit assignment hard. How do the composite rewards tie a final executor success back to one specific skill edit?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">You mention meta-skills emerging over time. Could you show me an example? And does the repo ever bloat on long streams, or does the curator prune?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">In VQS I worked on program-verified self-evolution for VLMs, so I&#x27;m curious whether a verified signal could help the curator decide which skills are worth keeping.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">10:30</span><span class="pos">#S1201</span></div>
+  <h4>Shafiq Joty (Salesforce)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/155493" target="_blank" rel="noopener">SkillOrchestra: Learning to Route Agents via Skill Transfer</a>
+  <p class="sum">Learns fine-grained skills from execution traces, models each agent&#x27;s competence and cost per skill, and routes each step of an interaction to the agent that best fits its current skill needs.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how the skills are discovered. Are they free-text descriptions an LLM writes, or clusters, and how many do you end up with?</span></div><div class="q"><span class="ql">Then</span><span class="qt">The 700x lower learning cost is striking. When you add a new agent, can you profile it quickly, or does the skill model need retraining?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">In Dr.LLM I trained lightweight routers that decide per layer whether to skip or repeat, so I&#x27;m curious how routing by skill avoids the collapse RL routers hit.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">10:45</span><span class="pos">#S3614</span></div>
+  <h4>Amazon</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/150756" target="_blank" rel="noopener">MSP: Modality Self-Play for Training Multimodal LLMs Without Paired Cross-Modal Data</a>
+  <p class="sum">Trains multimodal models to combine modalities without paired cross-modal data by having the model write text stand-ins for missing modalities and aligning them through learned bridges.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how good the proxy descriptions need to be. If the model writes a vague audio description for an image, does composition still work?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Where does this fall short compared to real paired audio-vision data? Is there a task where proxy text just can&#x27;t carry the signal?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">11:00</span><span class="pos">#S4605</span></div>
+  <h4>Euan Ong (Anthropic) + Neel Nanda (GDM)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/154333" target="_blank" rel="noopener">LoRAcles: Self-Supervised Weight-Space Interpretability at Scale</a>
+  <p class="sum">Trains language models that read LoRA adapter weights and answer questions about what the fine-tune learned, using a self-supervised setup of LoRAs trained on small document sets.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you feed LoRA weights into the model. Is it a learned encoder over the A and B matrices, or something like tokens per layer?</span></div><div class="q"><span class="ql">Then</span><span class="qt">You mention hallucinations. When a LoRAcle is wrong, is it usually inventing a behavior or missing a subtle one, and can you tell from its confidence?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Scaling looked smooth up to 100K LoRAs. What do you think breaks after that, the diversity of training data or the way weights are read in?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">In our NeurIPS paper we found temporal knowledge drift sits on its own axis in LLM representations, so reading behavior straight from weights is a neat complementary angle.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">11:15</span><span class="pos">#S2905</span></div>
+  <h4>Carles Domingo-Enrich (Microsoft Research)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/154808" target="_blank" rel="noopener">Reinforce Adjoint Matching: Scaling RL Post-Training of Diffusion and Flow-Matching Models</a>
+  <p class="sum">Shows that KL-regularized reward fine-tuning of diffusion and flow models reduces to the pretraining regression target corrected by the reward, giving a simple RL post-training method with no SDE rollouts or reward gradients.</p><div class="q"><span class="ql">Open with</span><span class="qt">So each step is just sample, score, noise and regress. I&#x27;m curious how noisy the REINFORCE correction gets with sparse or binary rewards.</span></div><div class="q"><span class="ql">Then</span><span class="qt">Reaching Flow-GRPO&#x27;s peak reward in far fewer steps is great. Did you see reward hacking, and how sensitive is it to the KL strength?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">11:30</span><span class="pos">#S3317</span></div>
+  <h4>Salesforce AI Research</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/150357" target="_blank" rel="noopener">CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling</a>
+  <p class="sum">Has a web agent answer verification questions about its own rollouts, keeps only questions a conformal certifier trusts, and uses them as step rewards in training and to pick trajectories at test time without an external judge.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious what the verification questions look like. Are they written per task or generic, and how many survive the conformal filter?</span></div><div class="q"><span class="ql">Then</span><span class="qt">The question bank transferred to GPT-5.5 at test time. Why do you think questions certified on an open model still work for a much stronger agent?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">In VQS, program verification raised label correctness from 76% to 94% for VLM self-evolution, so only trusting checks that are certified really resonates with me.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">11:45</span><span class="pos">#S3408</span></div>
+  <h4>Edoardo Ponti (Edinburgh), Yftah Ziser (NVIDIA)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/155539" target="_blank" rel="noopener">Self-Improving World Modelling with Latent Actions</a>
+  <p class="sum">Learns world models from state-only sequences by treating actions as latent and alternating GRPO updates between a forward model and an inverse dynamics model, each rewarded by the other&#x27;s log-probability.</p><div class="q"><span class="ql">Open with</span><span class="qt">Using the frozen partner&#x27;s log-probability as the reward is clever. Did you ever see the two models settle on some shortcut latent action?</span></div><div class="q"><span class="ql">Then</span><span class="qt">What do the latent actions look like in practice for visual dynamics? Are they readable enough to map onto real actions later?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">12:00</span><span class="pos">#S4721</span></div>
+  <h4>Polina Kirichenko, Zechun Liu (Meta)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/151668" target="_blank" rel="noopener">Quantized Reasoning Models Think They Need to Think Longer, but They Do Not</a>
+  <p class="sum">Finds that aggressive quantization makes reasoning models think longer and often drop answers they already reached, traces this to high-entropy spots where words like wait show up, and fixes it with a training-free logit penalty.</p><div class="q"><span class="ql">Open with</span><span class="qt">Up to 52% of failures had the right answer mid-reasoning. I&#x27;m curious if a simple answer-extraction trick would recover most of those too.</span></div><div class="q"><span class="ql">Then</span><span class="qt">The marker penalty is training-free. Does it hurt on hard problems where a real wait and rethink is needed, and how did you pick the marker list?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">In Dr.LLM we got 3.4 points more accuracy with 3 to 11 fewer layers per query, so I like seeing efficiency and accuracy go up together here too.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">12:15</span><span class="pos">#S4804</span></div>
+  <h4>Samuel Marks (Anthropic)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/149704" target="_blank" rel="noopener">Model Spec Midtraining: Improving How Alignment Training Generalizes</a>
+  <p class="sum">Adds a midtraining stage on synthetic documents that describe a model spec before alignment fine-tuning, which shapes how the model generalizes from the later demonstrations.</p><div class="q"><span class="ql">Open with</span><span class="qt">The cheese example is great. I&#x27;m curious how many synthetic spec documents you need before generalization flips, and whether diversity matters more than volume.</span></div><div class="q"><span class="ql">Then</span><span class="qt">Could someone use the same trick to plant a harmful generalization that the fine-tuning data wouldn&#x27;t reveal? How would you audit for that?</span></div>
+</article></section>
+<section class="sess" id="s4"><h3>Session 4 <span>Wed 9 Dec, 17:00–20:00</span></h3><article class="card pri">
+  <div class="top"><span class="time">17:00</span><span class="pos">#S3112</span><span class="star" title="Priority">★</span></div>
+  <h4>Amir Habibian (Qualcomm)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/152331" target="_blank" rel="noopener">Enhancing Novel View Synthesis via Geometry Grounded Set Diffusion</a>
+  <p class="sum">Uses a set-based multi-view diffusion model, grounded with coordinate maps and Plucker ray embeddings, to clean up novel views rendered by 3D Gaussian Splatting in driving scenes.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how many reference views the set mixer can take before attention cost bites. Does quality keep improving as you add cameras?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Under severe extrapolation, how do you stop the diffusion model from inventing plausible but wrong content, like a lane marking that isn&#x27;t there?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Do the enhanced views get distilled back into the Gaussians, or is it a per-frame post-process? I&#x27;m curious about runtime in a driving stack.</span></div>
+</article><article class="card pri">
+  <div class="top"><span class="time">17:20</span><span class="pos">#S3316</span><span class="star" title="Priority">★</span></div>
+  <h4>Xiaoming Zhao (Apple)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/153852" target="_blank" rel="noopener">Split-and-scale Latent 3D Representations</a>
+  <p class="sum">Gets more detail out of a pretrained 3D latent tokenizer at inference by applying it to smaller sub-regions of a scene, scaling latent capacity without training a bigger model.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you handle seams between sub-regions. Do neighboring regions disagree at the boundaries, and do you blend or overlap them?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Is there a point where regions get so small the tokenizer loses context and quality drops? How do you choose the split size?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">For the autoregressive generator, does it generate region by region? I&#x27;m wondering how you keep global structure consistent across regions.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">17:40</span><span class="pos">#S2013</span></div>
+  <h4>Pavlo Molchanov (NVIDIA)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/151150" target="_blank" rel="noopener">Agent Explorative Policy Optimization for Agentic Multimodal Reasoning</a>
+  <p class="sum">Fixes the weak learning signal for tool calls in agentic multimodal RL by keeping the thinking prefix of all-wrong tool-using rollouts and resampling only the tool call and what follows it.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how often resampling the tool call turns an all-wrong group into a mixed one. Is that rescue rate what drives most of the gains?</span></div><div class="q"><span class="ql">Then</span><span class="qt">How does uncertainty-based prefix selection work? Do you resample from the most uncertain point before the tool call?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Did the model call tools more often after AXPO, or just use them better? I&#x27;d love to know how that 30% tool-use rate moved.</span></div><div class="q"><span class="ql">Your link</span><span class="qt">At Tavus we raised tool-calling accuracy by 47% with DPO and on-policy distillation, so I&#x27;m curious how AXPO would compare against that kind of setup.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">18:00</span><span class="pos">#S2104</span></div>
+  <h4>Tim Rocktaschel group (GDM, UCL)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/139589" target="_blank" rel="noopener">Benchmarking Open-Ended Multi-Agent Coordination in Language Agents</a>
+  <p class="sum">Introduces alem, a JAX benchmark of long-horizon multi-agent survival and crafting tasks that tests how well LLM agents coordinate, communicate and split roles.</p><div class="q"><span class="ql">Open with</span><span class="qt">The Gemini versus GPT contrast was interesting. What did GPT-5.4 actually get wrong in coordination while still scoring well on base tasks?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Communication helped the most. Did you look at what agents actually say to each other, and is there a pattern in messages that lead to good coordination?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">18:20</span><span class="pos">#S4717</span></div>
+  <h4>Remi Munos (Meta)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/151436" target="_blank" rel="noopener">Iterative Policy Optimization: Batch-Online Multi-Turn RL via Single-Turn RL</a>
+  <p class="sum">Treats batch-online multi-turn RL as approximate policy iteration, fitting a turn-level Q-function from logged returns and then running ordinary single-turn GRPO against it, with no user simulator in the loop.</p><div class="q"><span class="ql">Open with</span><span class="qt">I like that it&#x27;s just single-turn GRPO with a learned Q as the reward. How many deploy and retrain rounds did you need before gains flattened?</span></div><div class="q"><span class="ql">Then</span><span class="qt">The Q-function only sees logged behavior. What happens when the new policy says something far from the logs and Q has to extrapolate?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Negotiation has clear end rewards. How would you get Monte Carlo returns for open-ended assistant chats where success is fuzzy?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">At Tavus I&#x27;m training a full-duplex conversational model with DPO and on-policy distillation, so learning from logged multi-turn conversations is really relevant to me.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">18:40</span><span class="pos">#S1006</span></div>
+  <h4>Jonathan Richens (GDM), Jakob Foerster</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/153840" target="_blank" rel="noopener">Inverting the Bellman Equation: From $Q$-Values to World Models</a>
+  <p class="sum">Proves that value-based agents trained on enough reward functions implicitly contain the environment&#x27;s transition model, and introduces P-learning to decode that model from their Q-values.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how many goals you needed in practice before the decoded model got accurate, compared to what the theory asks for.</span></div><div class="q"><span class="ql">Then</span><span class="qt">Could P-learning tell us what a big pretrained agent believes about its environment, kind of like a probe for its world model?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">19:00</span><span class="pos">#S2912</span></div>
+  <h4>Edward Grefenstette (GDM)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/153731" target="_blank" rel="noopener">Sparse Planning in Visual World Models via Cost Gradients</a>
+  <p class="sum">Speeds up planning in token-based visual world models by keeping only the spatial tokens with the largest planning-cost gradients, matching full-token planning at half the tokens on most tasks.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how often you recompute the gradient ranking. Every planning step, or can you reuse the selected tokens across CEM iterations?</span></div><div class="q"><span class="ql">Then</span><span class="qt">The AdaLN versus concat result is interesting. Do you think a different selector would fix concat, or is it about how actions enter the network?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">My WorldCache work speeds up video world models with content-aware caching, so picking tokens by what matters for planning feels like a complementary idea.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">19:20</span><span class="pos">#S3818</span></div>
+  <h4>Jinsung Yoon (Google)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/149165" target="_blank" rel="noopener">Reason in the Words You Speak: Idiolectal Paraphrasing Off-Policy Traces for Reasoning Distillation in VideoLLMs</a>
+  <p class="sum">Rewrites teacher reasoning traces into the student&#x27;s own wording before using them in GRPO, so the off-policy hints don&#x27;t get clipped away, and applies it to reasoning distillation for video LLMs.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how Dual-Reference Decoding keeps the meaning while switching to the student&#x27;s wording. Do you check the rewritten trace still reaches the answer?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Does paraphrasing still help when the teacher uses reasoning the student can&#x27;t produce yet? I wonder where idiolect rewriting hits its limit.</span></div><div class="q"><span class="ql">Your link</span><span class="qt">At Tavus I use on-policy distillation for a streaming video model, so the mismatch between teacher traces and the student&#x27;s own distribution is something I think about.</span></div>
+</article></section>
+
+<h2 id="thu">Thursday 10 December</h2>
+<section class="sess" id="s5"><h3>Session 5 <span>Thu 10 Dec, 10:00–13:00</span></h3><article class="card pri">
+  <div class="top"><span class="time">10:00</span><span class="pos">#S4126</span><span class="star" title="Priority">★</span></div>
+  <h4>Jonathan Lorraine (NVIDIA)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/153246" target="_blank" rel="noopener">Variance Reduction for Gradients from Diffusion Teachers</a>
+  <p class="sum">Treats gradients from frozen diffusion teachers as a two-stage sampling problem and reuses each expensive upstream computation across many cheap noise draws, with importance and stratified timestep sampling, for 2 to 3x compute savings.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you pick how many diffusion draws to reuse per render. Is there a simple rule from the cost ratio, or do you tune it?</span></div><div class="q"><span class="ql">Then</span><span class="qt">In single-step distillation the variance dropped a lot but FID didn&#x27;t move. What do you think the real bottleneck is there?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Would this help in video world model pipelines, where each upstream step like decoding frames is even more expensive?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">In WorldCache we sped up video world models with content-aware caching, so reusing expensive computation across cheap steps feels very familiar.</span></div>
+</article><article class="card pri">
+  <div class="top"><span class="time">10:20</span><span class="pos">#S4519</span><span class="star" title="Priority">★</span></div>
+  <h4>Taco Cohen, Jonas Gehring (Meta FAIR)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/151744" target="_blank" rel="noopener">Correctness vs Efficiency: Behavior Control with Weight-Space Extrapolation in Code RL</a>
+  <p class="sum">Trains code RL policies with rewards that relax efficiency limits to different degrees, finds a correctness-efficiency frontier that also shows up linearly in weight space, and extrapolates past the strict model to suppress reward hacking.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how far you can extrapolate past the strict model before things break. Does correctness start falling off at some point?</span></div><div class="q"><span class="ql">Then</span><span class="qt">The steering vector comes from a loose versus strict pair. Do you think the same trick works for other reward hacks, like tampering with tests?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Is the efficiency direction shared across settings, so a vector found on competitive programming also helps in agentic coding?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">10:40</span><span class="pos">#S1111</span></div>
+  <h4>Akshay Krishnamurthy, Tim Pearce (Microsoft Research)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/155772" target="_blank" rel="noopener">Next-Latent Prediction Transformers Learn Compact World Models</a>
+  <p class="sum">Adds a self-supervised objective that makes a transformer predict its next latent state from the current one and the next token, pushing it toward compact belief states with training and inference unchanged.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you stop the latent prediction from collapsing to something trivial. Is there a stop-gradient or target network like in JEPA-style setups?</span></div><div class="q"><span class="ql">Then</span><span class="qt">How does the variable-length self-speculative decoding work? Does the latent predictor draft several tokens ahead?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Do you think this helps long-context tasks, where a compact belief state could replace part of the KV cache?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">11:00</span><span class="pos">#S4204</span></div>
+  <h4>Apple</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/148156" target="_blank" rel="noopener">Sparse Layers are Critical to Scaling Looped Language Models</a>
+  <p class="sum">Shows looped language models scale well only when their shared layers are Mixture-of-Experts, since different experts fire on each pass, and that loop boundaries make good early-exit points.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how different the expert routing is across loops. Is it mostly different experts per pass, or more of a gradual drift?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Did you try making routing depend on loop index explicitly, or does it diverge naturally and that&#x27;s the point?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">In Dr.LLM, per-layer routers let a frozen LLM skip or repeat blocks, so routing that changes on each pass through shared layers is right up my alley.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">11:20</span><span class="pos">#S4518</span></div>
+  <h4>Wei Ping (NVIDIA)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/155022" target="_blank" rel="noopener">Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models</a>
+  <p class="sum">Trains a general reasoning model with sequential domain-by-domain RL stages that start from RLHF, instead of mixing all domains at once, giving one model with both instruct and thinking modes.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m surprised later RLVR stages rarely hurt earlier domains. Why do you think there&#x27;s so little forgetting, and did the stage order matter?</span></div><div class="q"><span class="ql">Then</span><span class="qt">RLHF as a first step boosting reasoning is unexpected. What&#x27;s your intuition for why preference training helps math and code later?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">How did you get instruct and thinking modes with no gap? Is it a prompt flag trained all along, or a separate stage?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">11:40</span><span class="pos">#S4615</span></div>
+  <h4>Yann LeCun, Randall Balestriero (Meta)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/152207" target="_blank" rel="noopener">When does LeJEPA learn a World Model?</a>
+  <p class="sum">Proves that LeJEPA recovers a world&#x27;s latent variables up to a linear map when latents follow stationary additive-noise dynamics, and that a Gaussian latent distribution is the only case where this holds.</p><div class="q"><span class="ql">Open with</span><span class="qt">Gaussian being the unique case is a striking result. How far from Gaussian can real data be before the approximate guarantee stops being useful?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Does linear identifiability actually give better planning in your robotic control experiments, compared to an encoder without that guarantee?</span></div>
+</article></section>
+<section class="sess" id="s6"><h3>Session 6 <span>Thu 10 Dec, 17:00–20:00</span></h3><article class="card">
+  <div class="top"><span class="time">17:00</span><span class="pos">#S3516</span></div>
+  <h4>Alexia Jolicoeur-Martineau (Samsung SAIT Montreal)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/150974" target="_blank" rel="noopener">Probabilistic Tiny Recursive Model</a>
+  <p class="sum">Adds Gaussian noise at each deep recursion step of Tiny Recursive Models and runs parallel trajectories chosen by the model&#x27;s Q head, giving large test-time gains on puzzles without retraining.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you tuned the noise scale. Too little and you&#x27;re stuck in one basin, too much and you lose the answer. Is it set per task?</span></div><div class="q"><span class="ql">Then</span><span class="qt">How good is the Q head at picking the right trajectory? Is there a big gap between its pick and an oracle choosing the best one?</span></div><div class="q"><span class="ql">If it goes well</span><span class="qt">Could you train with the noise too, so the model learns to use exploration instead of only getting it at test time?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">In LoopedWSP we worked on LLM-written looped transformers for long algorithmic reasoning, so I&#x27;m really interested in how small recursive models reason.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">17:15</span><span class="pos">#S4113</span></div>
+  <h4>Barbara De Salvo, Ziyun Li (Meta Reality Labs)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/153858" target="_blank" rel="noopener">UTOPI: Efficient Egocentric Long-Video Understanding in AR via User-Guided Token Pre-Compression</a>
+  <p class="sum">Compresses egocentric long video on AR glasses before the VLM sees it, using head motion to prune overlapping frames and eye tracking to keep what the user is looking at.</p><div class="q"><span class="ql">Open with</span><span class="qt">Using eye tracking to decide what to keep is clever. What happens when the question is about something the user never looked at?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Does this work in streaming, compressing as frames arrive, or does it need the whole video first?</span></div><div class="q"><span class="ql">Your link</span><span class="qt">My EfficientStream project targets real-time streaming video understanding on mobile devices, so on-device token budgets for long video are exactly my area.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">17:30</span><span class="pos">#S1217</span></div>
+  <h4>Sony Interactive, Antoine Cully</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/149488" target="_blank" rel="noopener">CODE-SHARP: Continuous Open-ended Discovery and Evolution of Skills as Hierarchical Reward Programs</a>
+  <p class="sum">Uses foundation models to grow an archive of Python reward programs, each a skill with prerequisites on earlier skills, and trains one agent from scratch with RL on them.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how you filter bad SHARPs. What stops the foundation model from writing reward programs that are trivially satisfied or impossible?</span></div><div class="q"><span class="ql">Then</span><span class="qt">On AI2-THOR you only used the initial state instead of source code. How much harder was skill discovery without code access?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">17:45</span><span class="pos">#S2520</span></div>
+  <h4>Shafiq Joty (Salesforce)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/155004" target="_blank" rel="noopener">Orch-RM: Reward Modeling for Multi-Agent Orchestration</a>
+  <p class="sum">Trains a Bradley-Terry reward model that scores multi-agent orchestration plans using win-lose pairs built from intermediate execution artifacts, then uses it to train orchestrators and scale at test time.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious which intermediate artifacts make the best win-lose pairs. Is it final answers only, or do you compare partial agent outputs too?</span></div><div class="q"><span class="ql">Then</span><span class="qt">You mention smaller gains on HotpotQA and GPQA. Do you think the reward model needs diverse orchestration plans to learn anything useful?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">18:00</span><span class="pos">#S3508</span></div>
+  <h4>Andre Araujo (Google)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/154724" target="_blank" rel="noopener">Training-Free Task Vectors for LLM Behavioral Control</a>
+  <p class="sum">Turns activation steering vectors into rank-one weight edits using only forward-pass statistics, giving task-vector-like directions that can add, remove and combine behaviors without fine-tuning.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious which layers you put the rank-one edits in. One layer or spread across many, and does it matter for composition?</span></div><div class="q"><span class="ql">Then</span><span class="qt">When you compose several edits, do they interfere? Is there a limit to how many behaviors you can stack before utility drops?</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">18:15</span><span class="pos">#S3707</span></div>
+  <h4>Chenxi Whitehouse (GDM), Francesco Barbieri (Snap)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/153931" target="_blank" rel="noopener">Rethinking Rubric Generation for Improving LLM Judge and Reward Modeling for Open-ended Tasks</a>
+  <p class="sum">Refines LLM-judge rubrics by recursively splitting coarse criteria into finer ones, filtering misaligned or redundant ones, and down-weighting correlated ones, which improves both judging and RL rewards.</p><div class="q"><span class="ql">Open with</span><span class="qt">I&#x27;m curious how the filter decides a rubric points the wrong way. Do you check it against preference labels or let the LLM decide?</span></div><div class="q"><span class="ql">Then</span><span class="qt">When the rubrics became the RL reward, did the policy game specific items? A 160% reward jump makes me wonder about hacking.</span></div>
+</article><article class="card">
+  <div class="top"><span class="time">18:30</span><span class="pos">#S4324</span></div>
+  <h4>Pablo Samuel Castro (GDM)</h4>
+  <a class="ttl" href="https://neurips.cc/virtual/2026/poster/138948" target="_blank" rel="noopener">Agentick: A Unified Benchmark for General Sequential Decision-Making Agents</a>
+  <p class="sum">Introduces Agentick, a single Gymnasium-style benchmark of 37 procedurally generated tasks for comparing RL, LLM, VLM, hybrid and human agents on equal footing.</p><div class="q"><span class="ql">Open with</span><span class="qt">ASCII beating natural language is surprising. Why do you think that happens, and how do VLMs do on the pixel version of the same tasks?</span></div><div class="q"><span class="ql">Then</span><span class="qt">Is Agentick ready for RL post-training of foundation models today? I&#x27;m curious which tasks you&#x27;d start with.</span></div>
+</article></section>
+
+<footer id="sources">
+  <p>Times are Sydney time (AEDT) and suggested slots only. Every poster is up for its whole session in Halls 1–4, ICC Sydney. ★ marks the posters I most want to catch.</p>
+  <p>The conversation advice is my summary of these guides.</p>
+  <ul>
+    <li><a href="https://web.uvic.ca/~nmehta/csc595_fall2025/lecture14_how_to_conference.pdf">How to conference, UVic lecture notes (after Gautam Kamath)</a></li>
+    <li><a href="https://www.stat.cmu.edu/~aramdas/checklists/aadi-conference-checklist.pdf">Aaditya Ramdas, conference checklist</a></li>
+    <li><a href="https://homes.cs.washington.edu/~mernst/advice/conference-attendance.html">Michael Ernst, attending an academic conference</a></li>
+    <li><a href="https://e-dorigatti.github.io/phd/research/2023/01/10/go-to-conferences.html">Go to conferences to meet people</a></li>
+    <li><a href="https://www.nature.com/naturecareers/article/a-step-by-step-guide-for-scientists-who-hate-conference-networking">Nature Careers, a guide for scientists who hate conference networking</a></li>
+    <li><a href="https://rochester.edu/college/gradstudies/support-resources/blog/2024-02-01-making-connections-at-conferences.html">University of Rochester, making connections at conferences</a></li>
+    <li><a href="https://www.aps.org/apsnews/2022/06/how-network-after-conferences">APS News, how to network after conferences</a></li>
+  </ul>
+</footer>
+</div>
+</body>
+</html>
