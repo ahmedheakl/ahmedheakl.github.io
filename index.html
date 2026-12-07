@@ -326,6 +326,61 @@ layout: default
         </td>
       </tr>
 
+      <!-- EfficientStream -->
+      <tr>
+        <td style="padding:20px;width:40%;vertical-align:middle">
+          <div class="one">
+            <img loading="lazy" src="images/efficientstream.png" width="500" alt="EfficientStream">
+          </div>
+        </td>
+        <td style="padding:20px;width:60%;vertical-align:middle">
+          <a href="data/EfficientStream.pdf">
+            <font color="black"><strong>EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices</strong></font>
+          </a>
+          <br>
+          <strong>Ahmed Heakl</strong>, Abdelrahman Elsayed, Rana Zayed, Abdelrahman M. Shaker, Fahad Shahbaz Khan, Salman Khan
+          <br>
+          <em>Under Review</em>
+          <br>
+          <a href="data/EfficientStream.pdf">Paper</a>
+          <p></p>
+          <p>
+            EfficientStream is a streaming video LLM that stores each video chunk once instead of rebuilding its context at every step, and is trained to
+            answer once per event. Old chunks go to disk and come back only when a question asks about the past, without re-encoding any frame, and timing
+            correction on the model's own rollouts raises OVO-Timing F1 by 7.8%. On a GPU, EfficientStream-0.8B is 2.6× faster than rebuilding its context at
+            comparable accuracy, and on an iPhone 17 Pro it streams live video for an hour on 8% of the battery with a 0.12 s time to first token.
+          </p>
+        </td>
+      </tr>
+
+      <!-- Looped Weight-Space Programming -->
+      <tr>
+        <td style="padding:20px;width:40%;vertical-align:middle">
+          <div class="one">
+            <img loading="lazy" src="images/loopedwsp.png" width="500" alt="Looped Weight-Space Programming">
+          </div>
+        </td>
+        <td style="padding:20px;width:60%;vertical-align:middle">
+          <a href="https://mbzuai-oryx.github.io/LoopedWSP/">
+            <font color="black"><strong>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</strong></font>
+          </a>
+          <br>
+          Abdelrahman Elsayed*, <strong>Ahmed Heakl*</strong>, Abdelrahman Shaker, Fahad Khan, Salman Khan
+          <br>
+          <em>Research Blog, Nov 2026</em>
+          <br>
+          <a href="https://mbzuai-oryx.github.io/LoopedWSP/">Blog</a> /
+          <a href="https://github.com/mbzuai-oryx/LoopedWSP">Code</a>
+          <p></p>
+          <p>
+            Instead of training, an LLM writes every weight of a small looped transformer by hand. The written transformer solves 100% of Maze-Hard
+            (and 100×100 mazes), where trained models reach 82–99.8% with millions of weights, and its smallest version uses only 928 weights, about
+            1,900× fewer than the best trained model. The same approach reaches 100% on Sudoku-Extreme, Tower of Hanoi up to 20 disks, and GraphWalks
+            up to 1M tokens, while gradient descent on the same architecture from random weights solves none of the mazes.
+          </p>
+        </td>
+      </tr>
+
       <!-- CEPO -->
       <tr>
         <td style="padding:20px;width:40%;vertical-align:middle">
@@ -523,29 +578,30 @@ layout: default
         </td>
       </tr>
 
-      <!-- The Geometry of Forgetting -->
+      <!-- Detecting Outdated Knowledge in LLMs (NeurIPS 2026) -->
       <tr>
         <td style="padding:20px;width:40%;vertical-align:middle">
           <div class="one">
-            <img loading="lazy" src="images/geometry-forgetting.png" width="500" alt="The Geometry of Forgetting">
+            <img loading="lazy" src="images/geometry-forgetting.png" width="500" alt="Detecting Outdated Knowledge in Large Language Models">
           </div>
         </td>
         <td style="padding:20px;width:60%;vertical-align:middle">
-          <a href="https://arxiv.org/abs/2605.09195">
-            <font color="black"><strong>The Geometry of Forgetting: Temporal Knowledge Drift as an Independent Axis in LLM Representations</strong></font>
+          <a href="https://openreview.net/forum?id=sZ9wFqGDVd">
+            <font color="black"><strong>Detecting Outdated Knowledge in Large Language Models</strong></font>
           </a>
           <br>
           Rania Elbadry*, <strong>Ahmed Heakl*</strong>, Fan Zhang, Dani Bouch, Yuxia Wang, Preslav Nakov, Zhuohan Xie
           <br>
           <em>NeurIPS 2026</em>
           <br>
-          <a href="https://arxiv.org/abs/2605.09195">Paper</a>
+          <a href="https://openreview.net/forum?id=sZ9wFqGDVd">Paper</a> /
+          <a href="https://github.com/mbzuai-nlp/geometry-of-staleness">Code</a>
           <p></p>
           <p>
-            We show that temporal knowledge drift, whether a stored fact has changed since training, is encoded as a direction in the residual stream
-            that is geometrically orthogonal to both correctness and uncertainty, so detectors built on those signals are blind to it by construction.
-            Across six instruction-tuned models, a linear drift probe reaches 0.83–0.95 AUROC while token entropy, semantic entropy, CCS, and SAPLMA
-            stay near chance (0.49–0.57), and a cross-cutoff experiment on identical inputs confirms the probe reads each model's own knowledge state.
+            Real-world facts, like who leads a government, can change after a model's training cutoff, so the model may confidently repeat an outdated answer.
+            Using dated Wikidata timelines, we label 3,511 queries by whether their answers changed after each model's cutoff and train a linear probe on hidden
+            states to detect this drift. Across six instruction-tuned LLMs from four families, the probe reaches 0.80–0.93 AUROC while correctness, uncertainty
+            and consistency methods stay near chance (0.49–0.56), because the drift direction is almost perpendicular to correctness and uncertainty.
           </p>
         </td>
       </tr>
@@ -764,7 +820,10 @@ layout: default
         <tr>
             <ul>
                 <li>
-                 <a href="https://arxiv.org/abs/2605.09195">The Geometry of Forgetting</a> got accepted into NeurIPS 2026! [09/2026].
+                 We released <a href="https://mbzuai-oryx.github.io/LoopedWSP/">Looped Weight-Space Programming</a>, where an LLM writes every weight of a looped transformer that solves 100% of Maze-Hard! [11/2026].
+                </li>
+                <li>
+                 <a href="https://openreview.net/forum?id=sZ9wFqGDVd">Detecting Outdated Knowledge in Large Language Models</a> got accepted into NeurIPS 2026! [09/2026].
                 </li>
                 <li>
                  Two papers accepted into EMNLP 2026: <a href="https://arxiv.org/abs/2609.12851">MedRoundsQA</a> (Main) and <a href="https://arxiv.org/abs/2609.00999">Right Frame, Wrong Rule</a> (Findings)! [08/2026].
