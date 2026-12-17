@@ -191,6 +191,45 @@ layout: default
         opacity: 0.9;
         pointer-events: auto;
     }
+
+    /* Download milestone badge, with a confetti burst from the script below */
+    .milestone {
+        display: inline-block;
+        margin: 6px 0 2px;
+        padding: 3px 12px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #fde68a, #fbcfe8, #bfdbfe);
+        color: #1b2a41 !important;
+        font-weight: bold;
+        animation: milestone-glow 2.4s ease-in-out infinite;
+    }
+
+    a.milestone:hover {
+        text-decoration: none !important;
+        filter: brightness(1.04);
+    }
+
+    #news .milestone, li .milestone {
+        margin: 0;
+        padding: 1px 9px;
+    }
+
+    @keyframes milestone-glow {
+        0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0); }
+        50% { box-shadow: 0 0 10px 2px rgba(251, 191, 36, 0.55); }
+    }
+
+    .confetti-piece {
+        position: fixed;
+        width: 7px;
+        height: 10px;
+        pointer-events: none;
+        z-index: 1000;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .milestone { animation: none; }
+    }
 </style>
 
 <table style="width:100%;max-width:1400px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
@@ -361,6 +400,34 @@ layout: default
             answer once per event. Old chunks go to disk and come back only when a question asks about the past, without re-encoding any frame, and timing
             correction on the model's own rollouts raises OVO-Timing F1 by 7.8%. On a GPU, EfficientStream-0.8B is 2.6× faster than rebuilding its context at
             comparable accuracy, and on an iPhone 17 Pro it streams live video for an hour on 8% of the battery with a 0.12 s time to first token.
+          </p>
+        </td>
+      </tr>
+
+      <!-- WorldCache -->
+      <tr>
+        <td style="padding:20px;width:40%;vertical-align:middle">
+          <div class="one">
+            <img loading="lazy" src="images/worldcache.jpg" width="500" alt="WorldCache">
+          </div>
+        </td>
+        <td style="padding:20px;width:60%;vertical-align:middle">
+          <a href="https://arxiv.org/abs/2603.22286">
+            <font color="black"><strong>WorldCache: Content-Aware Caching for Accelerated Video World Models</strong></font>
+          </a>
+          <br>
+          Umair Nawaz, <strong>Ahmed Heakl</strong>, Ufaq Khan, Abdelrahman Shaker, Salman Khan, Fahad Shahbaz Khan
+          <br>
+          <em>ECCV 2026</em>
+          <br>
+          <a href="https://arxiv.org/abs/2603.22286">Paper</a> /
+          <a href="https://umair1221.github.io/World-Cache/">Project Page</a> /
+          <a href="https://github.com/umair1221/WorldCache">Code</a>
+          <p></p>
+          <p>
+            WorldCache speeds up video world models without retraining by reusing features across denoising steps only when it is safe. It adapts the
+            caching threshold to motion, weights drift by saliency, warps and blends the cached features, and schedules thresholds across diffusion steps.
+            On Cosmos-Predict2.5-2B it runs 2.3× faster while keeping 99.4% of baseline quality on PAI-Bench, ahead of prior training-free caching methods.
           </p>
         </td>
       </tr>
@@ -775,6 +842,8 @@ layout: default
           <br>
           <em>Preprint</em>
           <br>
+          <a class="milestone" href="https://huggingface.co/MBZUAI/AIN" target="_blank" rel="noopener noreferrer" title="All-time downloads on Hugging Face">&#127881; 2.2M+ downloads on Hugging Face</a>
+          <br>
           <a href="https://arxiv.org/abs/2502.00094">Paper</a> /
           <a href="https://github.com/mbzuai-oryx/AIN">Code</a>
           <p></p>
@@ -831,6 +900,9 @@ layout: default
         <tbody>
         <tr>
             <ul>
+                <li>
+                 &#127881; <a href="https://huggingface.co/MBZUAI/AIN">AIN</a>, our Arabic-English multimodal model, passed <span class="milestone">2.2 million downloads</span> on Hugging Face! [12/2026].
+                </li>
                 <li>
                  We released <a href="https://mbzuai-oryx.github.io/LoopedWSP/">Looped Weight-Space Programming</a>, where an LLM writes every weight of a looped transformer that solves 100% of Maze-Hard! [11/2026].
                 </li>
@@ -941,5 +1013,49 @@ layout: default
     toTop.addEventListener('click', function () { window.scrollTo({ top: 0 }); });
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
+
+    // Confetti from the download milestone badges, once when each comes into view and again on hover.
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var colors = ['#f59e0b', '#ef4444', '#10b981', '#3b82f6', '#a855f7', '#ec4899'];
+    function burst(el) {
+      if (reduceMotion || !document.body.animate) return;
+      var r = el.getBoundingClientRect();
+      var x0 = r.left + r.width / 2, y0 = r.top + r.height / 2;
+      for (var i = 0; i < 44; i++) {
+        var p = document.createElement('span');
+        p.className = 'confetti-piece';
+        p.style.background = colors[i % colors.length];
+        p.style.left = x0 + 'px';
+        p.style.top = y0 + 'px';
+        if (Math.random() < 0.35) p.style.borderRadius = '50%';
+        document.body.appendChild(p);
+        var angle = Math.random() * Math.PI * 2;
+        var speed = 70 + Math.random() * 130;
+        var dx = Math.cos(angle) * speed;
+        var dy = Math.sin(angle) * speed * 0.8 - 90;
+        var rot = (Math.random() - 0.5) * 900;
+        var anim = p.animate([
+          { transform: 'translate(0, 0) rotate(0deg)', opacity: 1 },
+          { transform: 'translate(' + dx * 0.8 + 'px, ' + dy + 'px) rotate(' + rot * 0.5 + 'deg)', opacity: 1, offset: 0.35 },
+          { transform: 'translate(' + dx + 'px, ' + (dy + 260) + 'px) rotate(' + rot + 'deg)', opacity: 0 }
+        ], { duration: 1300 + Math.random() * 700, easing: 'ease-out' });
+        anim.onfinish = (function (node) { return function () { node.remove(); }; })(p);
+      }
+    }
+    var badges = Array.prototype.slice.call(document.querySelectorAll('.milestone'));
+    var lastBurst = 0;
+    badges.forEach(function (b) {
+      b.addEventListener('mouseenter', function () {
+        if (Date.now() - lastBurst > 1200) { lastBurst = Date.now(); burst(b); }
+      });
+    });
+    if ('IntersectionObserver' in window) {
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { burst(e.target); seen.unobserve(e.target); }
+        });
+      }, { threshold: 1 });
+      badges.forEach(function (b) { seen.observe(b); });
+    }
   })();
 </script>
